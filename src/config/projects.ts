@@ -44,6 +44,14 @@ export const allProjects: Project[] = [
     link: "https://zeraph.app",
   },
   {
+    title: "Magnetite",
+    description:
+      "A Minecraft Java Edition server written from scratch in Rust that runs Spigot and Paper plugins.",
+    emoji: "🧲",
+    link: "https://github.com/SelaDevelopment/magnetite",
+    isGithub: true,
+  },
+  {
     title: "Mikud",
     description: "Find a zip code of an address in Israel.",
     image: "/assets/projects/mikud_logo.webp",
