@@ -47,7 +47,7 @@ export const allProjects: Project[] = [
     title: "Magnetite",
     description:
       "A Minecraft Java Edition server written from scratch in Rust that runs Spigot and Paper plugins.",
-    emoji: "🧲",
+    image: "/assets/projects/magnetite_logo.webp",
     link: "https://github.com/SelaDevelopment/magnetite",
     isGithub: true,
   },
