@@ -53,11 +53,11 @@ export default function Home() {
         <WordSettle delay={0.7}>
           Right now I&apos;m building{" "}
           <Link
-            href="https://glade.chat"
+            href="https://github.com/SelaDevelopment/magnetite"
             target="_blank"
             className="font-medium text-ink underline decoration-accent-40 underline-offset-4 transition-colors hover:text-accent"
           >
-            Glade
+            Magnetite
           </Link>{" "}
           and{" "}
           <Link
